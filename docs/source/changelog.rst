@@ -27,6 +27,36 @@ with advance notice in the **Deprecations** section of releases.
 
 .. towncrier release notes start
 
+bookstore 0.3.12 (2026-12-03)
+=============================
+
+New features
+------------
+
+-  (`#673 <https://github.com/kevinbowen777/bookstore/673>`_): Add support for Python 3.15
+
+
+Security updated
+----------------
+
+- : Update django-allauth to 65.22.1
+
+- : Update psycopg to 3.3.9
+
+-  (`#673 <https://github.com/kevinbowen777/bookstore/673>`_): Update django to 6.1.4
+
+
+Contributor-facing changes
+--------------------------
+
+- : Update coverage to 7.17.3
+
+- : Update djlint to 1.54.0
+
+- : Update gunicorn to 27.0.1
+
+- : Update myst-parser to 5.2.0
+
 bookstore 0.3.11 (2026-11-08)
 =============================
 
