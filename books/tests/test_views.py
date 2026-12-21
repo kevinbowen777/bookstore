@@ -101,7 +101,7 @@ def test_book_create_form_valid(rf, admin_user):
     # Test that the book matches our form
     assert response.status_code == 302
     assert book.author == "Mark Lutz"
-    assert book.price == 69.00  # ruff: ignore[float-equality-comparison]
+    assert book.price == 69.00
     assert book.creator == admin_user
 
 
